@@ -1,4 +1,5 @@
-
+Nodes: [[60 Days System Design Question]]
+Tags: #system-design
 
 ### Your ML team trained a model that hits 94% accuracy in the notebook.
 

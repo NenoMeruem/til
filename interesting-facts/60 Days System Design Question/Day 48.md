@@ -1,4 +1,5 @@
-
+Nodes: [[60 Days System Design Question]]
+Tags: #system-design
 
 ### Your AI agent just got a user message: _“Book me a flight to Dubai next Friday.”_
 

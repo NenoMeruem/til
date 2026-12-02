@@ -1,3 +1,5 @@
+Nodes: [[60 Days System Design Question]]
+Tags: #system-design
 
 ### **Your data team just opened a $4,200 BigQuery bill.**
 
