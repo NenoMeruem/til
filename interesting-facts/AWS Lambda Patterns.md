@@ -15,7 +15,7 @@ Với nền tảng này, hãy cùng chúng tôi khám phá các **architecture p
 
 Fan-out là một trong những pattern mạnh mẽ và được sử dụng phổ biến nhất trong kiến trúc AWS Lambda. Cơ chế này cho phép một sự kiện (event) đơn lẻ kích hoạt nhiều tiến trình hạ nguồn (downstream processes) chạy song song (in parallel). Kỹ thuật này thường được triển khai thông qua các dịch vụ như **SNS (Simple Notification Service)** hoặc **EventBridge**, nơi một sự kiện được publish lên sẽ kích hoạt nhiều subscriber cùng lúc.
 
-![[Pasted image 20260622142059.png]]
+![Pasted image 20260622142059.png](https://lh3.googleusercontent.com/d/1VH-8RU-O1WjCTC-VlaE0wOJeD7_MV4fJ)
 
 #### Ví dụ về Fan-Out Pattern với AWS Lambda:
 
@@ -43,7 +43,7 @@ Trong mô hình này, các **producer** (bên tạo tin nhắn) sẽ đẩy mess
 
 Về bản chất, AWS Lambda được thiết kế để phục vụ các ứng dụng **event-driven** (hướng sự kiện). Một "sự kiện" có thể là việc upload file lên S3, một tin nhắn mới trong SQS, hoặc một request từ API Gateway. Mô hình này tận dụng triệt để đặc tính của Lambda để duy trì sự **loosely coupled** (kết nối lỏng lẻo) cho hệ thống.
 
-![[Pasted image 20260622142152.png]]
+![Pasted image 20260622142152.png](https://lh3.googleusercontent.com/d/1c2S6JnCPcU84bdtr7JfVXD704fttqpoM)
 
 Thay vì viết các **monolithic service** (dịch vụ nguyên khối) cồng kềnh, bạn chia nhỏ logic thành các hàm riêng biệt phản hồi theo sự kiện.
 
@@ -70,7 +70,7 @@ Khi hiện đại hóa các hệ thống **Legacy** (hệ thống cũ), **Strang
 **Cơ chế hoạt động:**
 Thay vì thay thế toàn bộ **Monolithic application** (ứng dụng nguyên khối), bạn sẽ "bóp nghẹt" nó bằng cách điều hướng (route) các **feature** (tính năng) cụ thể sang các **Lambda function** (kiến trúc serverless), trong khi hệ thống cũ vẫn tiếp tục vận hành song song. Theo thời gian, hệ thống cũ sẽ dần bị thu hẹp lại cho đến khi chỉ còn lại phiên bản mới hoàn toàn trên nền tảng Serverless.
 
-![[Pasted image 20260622142236.png]]
+![Pasted image 20260622142236.png](https://lh3.googleusercontent.com/d/1qX7LETw7_k_JK1Pu7LBavtcIwbPrlKtW)
 
 **Ví dụ:**
 *   Một trang thương mại điện tử ban đầu xử lý đơn hàng trong một **Monolith**.
@@ -91,7 +91,7 @@ Thay vì thay thế toàn bộ **Monolithic application** (ứng dụng nguyên 
 
 Trong mô hình này, một Lambda function đóng vai trò là **Command Handler** (bộ xử lý lệnh). Nó có trách nhiệm tiếp nhận **Trigger** (sự kiện kích hoạt), **Validate** (xác thực) request, áp dụng các **Business Rules** (quy tắc nghiệp vụ) và thực hiện **Orchestration** (điều phối) các tác vụ ở hạ tầng bên dưới (downstream). Lambda này tập trung hóa mọi quyết định logic (decision-making) và ủy thác các tác vụ thực thi cụ thể cho các Lambda hoặc dịch vụ khác.
 
-![[Pasted image 20260622142430.png]]
+![Pasted image 20260622142430.png](https://lh3.googleusercontent.com/d/1qN3-t1V1Q9Y1C2IXT1OhMegZSDSUYeNO)
 
 **Ví dụ:**
 Một Lambda chuyên xử lý việc "Đặt hàng" (Order Submission) sẽ thực hiện kiểm tra tính hợp lệ của đơn hàng, lưu thông tin vào Database, sau đó kích hoạt các "Worker Lambda" khác để xử lý thanh toán, gửi thông báo (notification) và cập nhật dữ liệu cho các hệ thống bên thứ ba.
@@ -110,7 +110,7 @@ Một Lambda chuyên xử lý việc "Đặt hàng" (Order Submission) sẽ th�
 
 Đây là mô hình **Giao tiếp đồng bộ (Synchronous Communication)** dành cho các Microservices dựa trên kiến trúc RESTful. Đây là mô hình web service cơ bản và là trường hợp sử dụng (use-case) tiêu chuẩn nhất của AWS Lambda khi đóng vai trò là backend service. Thông thường, Client sẽ giao tiếp với các backend service thông qua REST API, trong đó các lệnh đồng bộ được thực hiện theo cơ chế **Request/Response (Yêu cầu/Phản hồi)**.
 
-![[Pasted image 20260622142531.png]]
+![Pasted image 20260622142531.png](https://lh3.googleusercontent.com/d/1StTk49-8r4KE5akMcco-UBt4IWulAOGc)
 #### Mô hình RESTful Microservices
 Trong mô hình đồng bộ, Client gửi đi một request và bắt buộc phải đợi server xử lý rồi trả về response.
 

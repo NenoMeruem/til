@@ -5,7 +5,7 @@ Tags: #system-design
 ### Your API returns 10 million orders.
 
 
-![[Pasted image 20260817134652.png]]
+![Pasted image 20260817134652.png](https://lh3.googleusercontent.com/d/1hr5QUhC4WR5UYxNAXKx-cLwP5XgjQMXo)
 
 
 ### API của bạn trả về 10 triệu đơn hàng.
@@ -43,7 +43,7 @@ Nếu team của bạn đang tranh cãi về chiến lược phân trang, đây 
 
  **Phương án A — Phân trang bằng Con trỏ (Cursor Pagination) ✅ ĐÁP ÁN ĐÚNG**
 
-![[Pasted image 20260817140250.png]]
+![Pasted image 20260817140250.png](https://lh3.googleusercontent.com/d/1LGw6HW30mIWAsNkKKL7CIhNEwgZeRzQk)
 
 
 Mã hóa cặp giá trị định danh cuối cùng đã thấy `(created_at, id)` thành một **opaque token** (token ẩn/mã hóa mờ). Ở request tiếp theo, giải mã token đó và sử dụng mệnh đề `WHERE created_at < :last_ts OR (created_at = :last_ts AND id < :last_id)` làm điểm mốc (**anchor**) cho truy vấn.

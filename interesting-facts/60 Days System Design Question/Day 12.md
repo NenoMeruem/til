@@ -5,7 +5,7 @@ Tags: #system-design
 
 Khi bảng `events` trên PostgreSQL 15 của bạn chạm mốc 200 triệu dòng...
 
-![[Pasted image 20260626103948.png]]
+![Pasted image 20260626103948.png](https://lh3.googleusercontent.com/d/1i8jdGFd6ZctI8j007NWqE_0DpZ6NQkRU)
 
 Tốc độ Ingestion (nạp dữ liệu) đang duy trì ở mức 8K writes/sec từ Kafka consumer. Trước đây, P99 write latency chỉ là 12ms, nhưng hiện tại đã vọt lên 140ms và vẫn đang tiếp tục tăng.
 
@@ -31,7 +31,7 @@ Dưới đây là bản dịch bài viết sang tiếng Việt, sử dụng các
 
 Dưới đây là lý do tại sao phương án này thắng thế, và tại sao ba phương án còn lại dễ gây "bẫy" ngay cả với các kỹ sư dày dạn kinh nghiệm.
 
-![[Pasted image 20260626103937.png]]
+![Pasted image 20260626103937.png](https://lh3.googleusercontent.com/d/1Q9RATcJPXT8ZcLnn-URBruODRCWE8nRn)
 
 ### Tại sao D (Partial Index) là lựa chọn tối ưu?
 

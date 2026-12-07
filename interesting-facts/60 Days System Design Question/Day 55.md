@@ -5,7 +5,7 @@ Tags: #system-design
 ### You built an agent. It works.
 
 
-![[Pasted image 20261202162735.png]]
+![Pasted image 20261202162735.png](https://lh3.googleusercontent.com/d/1Hqy96CwI8oJydTt0K720aJo4qR0WM70x)
 
 
 
@@ -41,7 +41,7 @@ Bạn sẽ chọn phương án nào — A, B, C hay D — và tại sao? Xem ph�
 
 **Đáp án: A — Centralized Orchestrator (Bộ điều phối tập trung)**
 
-![[Pasted image 20261202163141.png]]
+![Pasted image 20261202163141.png](https://lh3.googleusercontent.com/d/1kBfuguRvQbHruRZgaNtSuhcCyQfVDInv)
 
 Dưới đây là phân tích chi tiết từng phương án và ngữ cảnh áp dụng thực tế của chúng:
 

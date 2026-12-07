@@ -5,7 +5,7 @@ Tags: #system-design
 
 
 
-![[Pasted image 20261130163516.png]]
+![Pasted image 20261130163516.png](https://lh3.googleusercontent.com/d/1C2KFdOcDKxebyTjHDCigYH8MruUojmom)
 
 
 Team Data của bạn vừa mang về một hóa đơn BigQuery trị giá $4,200.
@@ -36,7 +36,7 @@ Hãy chọn một đáp án — **A, B, C, hoặc D** — và giải thích lý 
 
 **Vì sao phương án D là tối ưu:**
 
-![[Pasted image 20261130164659.png]]
+![Pasted image 20261130164659.png](https://lh3.googleusercontent.com/d/1C1QhNPV321j1iQGATTuETekVCkqiMZr9)
 
 Các câu lệnh query của analyst (chuyên viên phân tích) luôn lọc (filter) trên hai cột: khoảng thời gian (`date range`) và mã khách hàng (`customer_id`). Chiến lược chỉ đánh index/khóa đơn (`single-key strategy`) chỉ bảo vệ được một phía và bỏ mặc phía còn lại.
 

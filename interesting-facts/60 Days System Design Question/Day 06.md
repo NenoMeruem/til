@@ -4,7 +4,7 @@ Tags: #system-design
 ### Khi Distributed Locking (Khóa phân tán) phản chủ: Bạn đang chọn phương án nào?
 
 
-![[Pasted image 20260623145226.png]]
+![Pasted image 20260623145226.png](https://lh3.googleusercontent.com/d/13eY-kCQLmhJVTQAmyu1Kmvpoaxb-hQyN)
 
 
 Hệ thống Job Scheduler của bạn đang chạy trên 3 instances nằm sau một ALB (Application Load Balancer). Cứ mỗi 5 phút, một tiến trình Cron lại kích hoạt job "generate-daily-report". Vấn đề là cả 3 instances đều cố gắng tranh giành để thực thi job này cùng lúc.
@@ -34,7 +34,7 @@ Cả 4 phương án trên đều là những cách tiếp cận thực tế. Tuy
 **Bạn chọn phương án nào? Hãy cùng thảo luận!**
 
 1. **Tại sao phương pháp (SETNX + TTL + Fencing Token) lại giành chiến thắng?**
-![[Pasted image 20260623145204.png]]
+![Pasted image 20260623145204.png](https://lh3.googleusercontent.com/d/1pQLZGFI36IfNXM8U9iLi223j7TXrToF4)
 
 Trong hệ thống phân tán, việc chỉ sử dụng một **Distributed Lock (khóa phân tán)** là không đủ để bảo vệ tài nguyên. Bạn luôn phải giả định rằng instance đang giữ khóa có thể đã bị "chết" (crash), bị treo (paused) hoặc mất kết nối mạng (network partition). Hệ quả là: khóa có thể bị cấp lại (reassign) cho một tiến trình khác trong khi chủ sở hữu cũ vẫn lầm tưởng rằng mình đang nắm giữ quyền truy cập. Đây chính là kịch bản "thảm họa": **GC (Garbage Collection) pause** xảy ra, **TTL (Time-to-live)** của khóa hết hạn, Redis cấp khóa cho một instance khác, và instance cũ "tỉnh dậy" rồi tiếp tục thực hiện lệnh ghi dữ liệu như bình thường.
 

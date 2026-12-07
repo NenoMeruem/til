@@ -11,7 +11,7 @@ Mỗi khi thêm một service mới, đồng nghĩa với việc chúng ta phả
 *   Mobile → `PaymentService` (payments.api.com)
 *   ...và `NotificationService` vào sprint tới.
 
-![[Pasted image 20260622165239.png]]
+![Pasted image 20260622165239.png](https://lh3.googleusercontent.com/d/1QeZHJCFfKxHBmB2uvm9LYyvd6SjQVhr5)
 
 **Vấn đề:** Client (ứng dụng di động) đang đảm nhận vai trò định tuyến (routing) – công việc lẽ ra thuộc về phía backend. Bạn sẽ làm gì?
 *   **A) Thêm API Gateway:** Tạo một điểm truy cập duy nhất, tất cả các service nằm sau một domain.
@@ -29,7 +29,7 @@ Trong số này, có 3 phương án là các mô hình (pattern) thực tế v�
 
 ### Tại sao nên sử dụng API Gateway?
 
-![[Pasted image 20260622165353.png]]
+![Pasted image 20260622165353.png](https://lh3.googleusercontent.com/d/1GP-psykhW1dRIk0Uv-F7KuPLaKnLA1Km)
 
 **Một domain, một luồng xác thực (auth flow), một cấu trúc phản hồi lỗi (error contract).**
 

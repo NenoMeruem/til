@@ -3,7 +3,7 @@
 ### It’s 2am. Your LLM agent is on fire and every log says HTTP 200
 
 
-![[Pasted image 20261202170419.png]]
+![Pasted image 20261202170419.png](https://lh3.googleusercontent.com/d/1KiW3yfdEo_BrVDjccBU-PvJUXbEenBDU)
 
 
 
@@ -49,7 +49,7 @@ Evals (Đánh giá định lượng) trả lời cho một câu hỏi khác: *ch
 
 **Tại sao phương án A giành chiến thắng:**
 
-![[Pasted image 20261202172832.png]]
+![Pasted image 20261202172832.png](https://lh3.googleusercontent.com/d/1o1toFYUifLbLsXTsNvaSlKE3H53dwVGI)
 
 Mọi vấn đề trong kịch bản này đều bắt nguồn từ một root cause (nguyên nhân gốc rễ) duy nhất — bạn không thể nhìn thấy hình thù của một chuỗi agent thực thi (agent run) trông như thế nào.
 

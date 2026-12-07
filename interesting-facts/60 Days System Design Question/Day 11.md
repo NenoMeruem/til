@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Pod của bạn đang trong trạng thái restart, Webhook bị timeout. Stripe sẽ retry — và giờ bạn đang phải chạy đua với chính hệ thống của mình."
 
-![[Pasted image 20260624074543.png]]
+![Pasted image 20260624074543.png](https://lh3.googleusercontent.com/d/1fpC1kYXBgLi4P0xP14EJypqInOv49oPC)
 
 **Bối cảnh:**  
 Bạn có một NestJS API chạy trên ECS (AWS), với 4 tasks nằm sau một ALB (Application Load Balancer). Stripe gửi các event `charge.succeeded` qua POST request tới endpoint `/webhooks/stripe`. Bạn có khoảng 10 giây để trả về HTTP 200 trước khi Stripe báo timeout và đưa request đó vào hàng đợi retry. Vào dịp Black Friday, bạn phải gánh khoảng 80 webhooks/giây.
@@ -32,7 +32,7 @@ Nếu team của bạn từng triển khai webhook handler trong trạng thái "
 
 **Đáp án: C — Xác thực chữ ký (Verify signature), trả về mã 200 ngay lập tức, sau đó đẩy sự kiện vào một hàng đợi nội bộ (internal queue). ✅**
 
-![[Pasted image 20260623171836.png]]
+![Pasted image 20260623171836.png](https://lh3.googleusercontent.com/d/1W9IT26ModIusW0TN_wbRkmKsE3HRul_K)
 
 Dưới đây là lý do tại sao cách làm này hiệu quả và tại sao các phương án còn lại dễ khiến các kỹ sư "sập bẫy":
 

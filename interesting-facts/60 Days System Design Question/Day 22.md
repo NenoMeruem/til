@@ -4,7 +4,7 @@ Tags: #system-design
 
 #### Your payment service just charged a customer.
 
-![[Pasted image 20260807141752.png]]
+![Pasted image 20260807141752.png](https://lh3.googleusercontent.com/d/14KPcgpC-UlZlj3NIx_JMvsJhfUfbpAJr)
 
 
 Hệ thống vừa thanh toán thành công cho một khách hàng."
@@ -45,7 +45,7 @@ Chào bạn, để dịch một đoạn văn ngắn mang tính kỹ thuật cao 
 
 **D — SQS + at-least-once + idempotency key (ĐÚNG)**
 
-![[Pasted image 20260807142236.png]]
+![Pasted image 20260807142236.png](https://lh3.googleusercontent.com/d/19w9m-H4UCmT2NA-no6XEdDvjHeHOajr2)
 
 Đây là phương án duy nhất chấp nhận thực tế là "hệ thống phân tán không bao giờ hoàn hảo" và thiết kế kiến trúc xoay quanh điểm yếu đó. Cơ chế *at-least-once* (giao ít nhất một lần) đảm bảo message (tin nhắn/thông điệp) chắc chắn sẽ đến nơi — và đôi khi có thể bị lặp lại (về hai lần). Bằng cách áp dụng tính *idempotency* (tính bất biến/khử trùng lắp) ở phía *consumer* (bên tiêu thụ message) — ví dụ như lưu cặp khóa `payment_id:email:v1` vào bảng *dedup* (bảng chống trùng lặp) — thì lần giao thứ hai sẽ trở thành một thao tác *no-op* (không làm gì cả). Kết quả thực tế là: không bỏ sót request nào, cũng không bị thanh toán/gửi trùng lặp. Đây chính xác là cách mà Stripe và AWS đang xử lý. *Queue* (hàng đợi) giúp hấp thụ sự bất định của mạng, còn *idempotency* giúp triệt tiêu các bản ghi trùng lặp.
 

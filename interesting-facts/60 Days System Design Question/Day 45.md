@@ -4,7 +4,7 @@ Tags: #system-design
 
 ### Your search box returns results in 80ms.
 
-![[Pasted image 20261130143451.png]]
+![Pasted image 20261130143451.png](https://lh3.googleusercontent.com/d/11wwIGBeJHDkEVPu4vrRfDx7UsIJexKFy)
 
 
 Hộp tìm kiếm của bạn trả về kết quả trong 80ms.
@@ -39,7 +39,7 @@ Hãy chọn một — **A, B, C, hoặc D** — và giải thích tại sao. Tô
 **Lý do A chiến thắng (Elasticsearch):**
 
 
-![[Pasted image 20261130144339.png]]
+![Pasted image 20261130144339.png](https://lh3.googleusercontent.com/d/1aSyJQFu7pJTuqWYv-YqjpzsykXiNO64m)
 
 Elasticsearch được xây dựng dựa trên cấu trúc **inverted index** (chỉ mục đảo ngược). Khi bạn index một document, Elasticsearch sẽ tiến hành **tokenize** (phân tách văn bản thành các token) và ghi ra các **posting list** (danh sách bài đăng/vị trí): từ “database” → `[doc_1, doc_5, doc_23…]`, từ “index” → `[doc_2, doc_5, doc_18…]`. Khi có một query tìm kiếm “database index”, hệ thống sẽ thực hiện phép **posting-list intersection** (giao các posting list) với tốc độ cực nhanh — hoàn toàn không phải thực hiện **table scan** (quét toàn bộ bảng).
 

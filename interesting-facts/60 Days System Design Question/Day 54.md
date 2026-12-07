@@ -4,7 +4,7 @@ Tags: #system-design
 ### You built a RAG pipeline. Works great in dev.
 
 
-![[Pasted image 20261202161639.png]]
+![Pasted image 20261202161639.png](https://lh3.googleusercontent.com/d/15Bk2x2FYWSXIzphO4ggYyh4kWWWNHk4t)
 
 
 
@@ -45,7 +45,7 @@ Dưới đây là bản dịch sang tiếng Việt, được tối ưu hóa bằ
 
  **Đáp án chuẩn là C — Tích hợp Version Registry kết hợp Hot Swap (Hoán đổi nóng)**
 
-![[Pasted image 20261202161935.png]]
+![Pasted image 20261202161935.png](https://lh3.googleusercontent.com/d/1DwbUbp-l9cG7taE_QS_hsjBOOSHsq4vy)
 
 Đây là giải pháp duy nhất giải quyết được *bài toán gốc rễ*: **Mô hình Embedding của bạn đã thay đổi**. Khi bạn fine-tune hoặc upgrade model, phương án A và B vẫn sẽ phục vụ một cái index bị "nhiễu" (mixed index) — nghĩa là có chứa cả vector từ model v1 lẫn v2. Lúc này, toán tử tính độ tương tự Cosine (Cosine Similarity) sẽ tạch, bởi vì bạn đang đem so sánh các vector đến từ những không gian vector (embedding spaces) khác nhau. Chúng hoàn toàn không tương thích. 
 

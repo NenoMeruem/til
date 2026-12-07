@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your order service takes 200 writes/sec at peak.
 
 
-![[Pasted image 20260827161524.png]]
+![Pasted image 20260827161524.png](https://lh3.googleusercontent.com/d/1CUqt0q0IVOaWl_wkFrJpS5NCX364hRp-)
 
 
 
@@ -48,7 +48,7 @@ Nếu team của bạn đang tranh cãi về **audit trails** hay việc **redes
 **Đáp án: A — Event Sourcing **
 
 Dưới đây là lý do tại sao, và tại sao 3 phương án còn lại nghe có vẻ hợp lý nhưng lại đi chệch trọng tâm:
-![[Pasted image 20260827161909.png]]
+![Pasted image 20260827161909.png](https://lh3.googleusercontent.com/d/1vwtHjcey0DuPW2wTunleyl1w9kjPCppE)
 
 
 **Tại sao A là lựa chọn chính xác (Event Sourcing):**

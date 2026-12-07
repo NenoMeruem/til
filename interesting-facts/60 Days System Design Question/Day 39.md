@@ -4,7 +4,7 @@ Tags: #system-design
 
 # You have a payment system. Two users try to spend from the same wallet balance at the same time.
 
-![[Pasted image 20260928152431.png]]
+![Pasted image 20260928152431.png](https://lh3.googleusercontent.com/d/1s7l5MxlwpkdEkMOeBjqpU0Me_UzIQclv)
 
 
 Bạn đang vận hành một hệ thống thanh toán. Hai user (người dùng) cùng lúc cố gắng thực hiện giao dịch trừ tiền từ một `wallet balance` (số dư ví).
@@ -36,7 +36,7 @@ Nếu bạn đang xây dựng bất kỳ hệ thống nào có xử lý `concurr
 
 
 **Tại sao B thắng (Optimistic Locking - Khóa lạc quan):**
-![[Pasted image 20260928153051.png]]
+![Pasted image 20260928153051.png](https://lh3.googleusercontent.com/d/1JcOQGvKbriXkI6LyJbN_q68dp4Y3aEro)
 
 Bạn đọc một bản ghi (row) trong bảng ví tiền và lấy ra số hiệu phiên bản (`version number`). Khi thực hiện ghi (write), bạn đính kèm thêm một điều kiện `WHERE version = :read_version`. Nếu một transaction (giao dịch) khác đã cập nhật bản ghi đó trước rồi, câu lệnh `WHERE` của bạn sẽ không khớp với dòng nào cả — xung đột được phát hiện, tiến hành retry (thử lại).
 

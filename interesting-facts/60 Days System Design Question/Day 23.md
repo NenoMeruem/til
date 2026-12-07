@@ -4,7 +4,7 @@ Tags: #system-design
 
 #### Your feed service was reading at 20ms.
 
-![[Pasted image 20260807142454.png]]
+![Pasted image 20260807142454.png](https://lh3.googleusercontent.com/d/1C_1lRD0k3osVpsD46ZJ4oXjfZzj7A0MS)
 
 
 
@@ -31,7 +31,7 @@ Bạn chọn phương án nào — A, B, C, hay D — và tại sao? Xem phân t
 **Đáp án: C — Hybrid Fanout (Mô hình Fanout lai)**
 **Tại sao C là đáp án chính xác:**
 
-![[Pasted image 20260807143322.png]]
+![Pasted image 20260807143322.png](https://lh3.googleusercontent.com/d/1F98n09ghADA0LTPoOf7J1Y0CzW7YcrK-)
 
 Đây chính là cách mà Twitter (X) đã giải quyết bài toán thực tế — họ đã công bố kiến trúc này. Mấu chốt của vấn đề là: 
 * Mô hình **Fanout-on-write** (Đẩy dữ liệu khi ghi) giúp quá trình đọc của user diễn ra cực nhanh, nhưng lại là thảm họa đối với các tài khoản có lượng follower khổng lồ (celebrity/KOL). 

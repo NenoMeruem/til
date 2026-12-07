@@ -5,7 +5,7 @@ Tags: #system-design
 ### You have an AI product with 4 specialized agents: a Planner, a Researcher, a Coder, and a Reviewer.
 
 
-![[Pasted image 20260819171830.png]]
+![Pasted image 20260819171830.png](https://lh3.googleusercontent.com/d/1wOpF6Ecs0chrQVoSQe3LmT08jOtYFIHB)
 
 
 
@@ -42,7 +42,7 @@ Nếu bạn đang build các **agentic systems** (hệ thống đa tác tử), h
 
 **Đáp án đúng: C — Thực thi dựa trên DAG (Directed Acyclic Graph - Đồ thị có hướng không có chu trình)**
 
-![[Pasted image 20260819172052.png]]
+![Pasted image 20260819172052.png](https://lh3.googleusercontent.com/d/1gQc_ihdN10AhMDc3LcGTi4Qp_SYQ2WDl)
 
 Pipeline (luồng xử lý) của bạn có các hard dependency (phụ thuộc cứng: Coder bắt buộc phải đợi **CẢ** Planner VÀ Researcher) **VÀ** cần có vòng lặp retry (Reviewer quay vòng lại Coder nếu xử lý thất bại).
 

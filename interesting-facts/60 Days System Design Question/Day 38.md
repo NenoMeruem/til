@@ -6,7 +6,7 @@ Tags: #system-design
 
 
 
-![[Pasted image 20260928141730.png]]
+![Pasted image 20260928141730.png](https://lh3.googleusercontent.com/d/1nJZnJXU4zbWhDQxPpZIHKDo-MUPtqrNE)
 
 
 **LLM của bạn có context window là 128K tokens.**
@@ -27,7 +27,7 @@ Hãy chọn một phương án — và cho tôi biết bạn thực sự sẽ á
 
 **Tại sao Phương án A thắng thế (RAG với cơ chế chia nhỏ Embedding - Chunked Embeddings)**
 
-![[Pasted image 20260928152214.png]]
+![Pasted image 20260928152214.png](https://lh3.googleusercontent.com/d/1SVD66PsvRc52jFtjMfxfn5IY2TBEAZI-)
 
 Bạn tiến hành cắt nhỏ (split) tài liệu thành các đoạn chồng lấp lên nhau (overlap chunks, khoảng ~500 token, với độ chồng lấp ~10–20%), chuyển đổi từng đoạn thành vector (embed), lưu trữ chúng trong một Vector Database (như Pinecone, pgvector, Qdrant), và thực hiện truy vấn (retrieve) top-k kết quả phù hợp nhất khi có câu hỏi (query time).
 

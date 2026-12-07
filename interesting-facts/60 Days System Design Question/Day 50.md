@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your ML team trained a model that hits 94% accuracy in the notebook.
 
 
-![[Pasted image 20261130165348.png]]
+![Pasted image 20261130165348.png](https://lh3.googleusercontent.com/d/1d0BO-LBVjtJ79FtggqrQKgjZq7oDZSBW)
 
 
 
@@ -43,7 +43,7 @@ Hãy chọn một đáp án — **A, B, C, hoặc D** — và giải thích lý 
 
 **Tại sao A là đáp án thắng (Dynamic Batching - Gom nhóm động):**
 
-![[Pasted image 20261130170437.png]]
+![Pasted image 20261130170437.png](https://lh3.googleusercontent.com/d/1zFSmpLZUitn5t6LKXHXbGcWhzFIP4SWG)
 
 Bằng chứng thuyết phục (smoking gun) nằm ở bộ thông số: 3K RPS (số request mỗi giây), P99 = 4.2s, GPU utilization = 23%.
 

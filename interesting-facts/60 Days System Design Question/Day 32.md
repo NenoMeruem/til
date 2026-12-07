@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Your startup just got its first SOC 2 audit.
 
-![[Pasted image 20260827105920.png]]
+![Pasted image 20260827105920.png](https://lh3.googleusercontent.com/d/1eFoklnibIXaKhUN6dbFFhqfKOEqVWotZ)
 
 
 Startup của bạn vừa trải qua đợt kiểm toán SOC 2 đầu tiên.
@@ -50,7 +50,7 @@ Nếu team của bạn đang tranh cãi nảy lửa về vấn đề này ngay l
 
 **A — AWS Secrets Manager (Giải pháp tối ưu)**
 
-![[Pasted image 20260827160637.png]]
+![Pasted image 20260827160637.png](https://lh3.googleusercontent.com/d/11344O6lMwTxsKz0yAz_5GkisCyWJAQds)
 
 Hệ thống của bạn vốn đã chạy hoàn toàn trên nền tảng AWS (Cloud-native với Lambda, SQS, S3). Vì vậy, Secrets Manager mang lại cho bạn những lợi ích sau:
 

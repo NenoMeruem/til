@@ -5,7 +5,7 @@ Tags: #system-design
 ### Your monolith is 6 years old.
 
 
-![[Pasted image 20261130145425.png]]
+![Pasted image 20261130145425.png](https://lh3.googleusercontent.com/d/1NDewqhD4_RzW2WoRo5MzpYoucfelLuj6)
 
 
 ### Ứng dụng Monolith của bạn đã 6 tuổi.
@@ -40,7 +40,7 @@ Bạn cần tách `Returns` thành một **standalone service** (dịch vụ đ�
 
 **Tại sao A là phương án chiến thắng (Mô hình Strangler Fig):**
 
-![[Pasted image 20261130162244.png]]
+![Pasted image 20261130162244.png](https://lh3.googleusercontent.com/d/1tAgRIh0P7QompwBt7sV6fHtPEeVkmbUk)
 
 Bạn đặt một **routing proxy** (proxy định tuyến) đứng trước hệ thống **monolith** (khối nguyên khối). Traffic (lưu lượng truy cập) liên quan đến tính năng mới sẽ được route (điều hướng) sang service mới, trong khi monolith vẫn xử lý các phần còn lại. Bạn chạy song song cả hai hệ thống — không có cảnh đóng băng code, không có cú **big-bang** rủi ro cao. Bạn tiến hành **migrate** (di chuyển) từng **endpoint** một, và mỗi bước đều có thể **rollback** (hoàn tác) độc lập. Bạn chỉ **deprecate** (khai tử) code cũ trên monolith sau khi service mới đã chứng minh được độ ổn định dưới **real load** (tải thực tế). Netflix và Amazon đều đã áp dụng các phiên bản của mô hình này ở **scale** (quy mô) lớn.
 

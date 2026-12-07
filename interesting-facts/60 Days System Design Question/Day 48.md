@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your AI agent just got a user message: _“Book me a flight to Dubai next Friday.”_
 
 
-![[Pasted image 20261130162401.png]]
+![Pasted image 20261130162401.png](https://lh3.googleusercontent.com/d/1z84wckQohLUHlX1jgKAAbvAyLW7hzd1E)
 
 
 
@@ -24,7 +24,7 @@ Làm sao để agent quyết định nên gọi tool nào, theo thứ tự nào,
 
  **A — Vòng lặp ReAct: Lựa chọn tối ưu cho đa số trường hợp**
  
-![[Pasted image 20261130162652.png]]
+![Pasted image 20261130162652.png](https://lh3.googleusercontent.com/d/1-Dv845A4REkAtmyeC5JeGdXDMij6BEFN)
 
 ReAct (Reason + Act: Suy luận + Hành động) đang là design pattern (mẫu thiết kế) thống trị trong môi trường production (thực tế) có lý do của nó.
 

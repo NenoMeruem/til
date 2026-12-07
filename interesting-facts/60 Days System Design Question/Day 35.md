@@ -3,7 +3,7 @@ Tags: #system-design
 ### You’re building the “find nearby drivers” feature for a ride-hailing app.
 
 
-![[Pasted image 20260827170957.png]]
+![Pasted image 20260827170957.png](https://lh3.googleusercontent.com/d/1VlKE4skEVFySVu5tuNd1cNBz6jhUJuvr)
 
 
 
@@ -36,7 +36,7 @@ Bạn sẽ chọn phương án nào — **A, B, C, hay D** — và tại sao? Xe
 
 **Tại sao Lưới Lục Giác (H3) lại thắng thế?**
 
-![[Pasted image 20260828152251.png]]
+![Pasted image 20260828152251.png](https://lh3.googleusercontent.com/d/1LX-AUiL2fE1hEcuWzz-dSZeja4Krqgfh)
 
 Uber đã mã nguồn mở (open-source) thuật toán **H3** chính để giải quyết bài toán này. 
 

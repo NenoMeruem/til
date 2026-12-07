@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Khi "N+1" trở thành bài toán cân não
 
-![[Pasted image 20260622172547.png]]
+![Pasted image 20260622172547.png](https://lh3.googleusercontent.com/d/1uvAeFVGGFmZRTouIFHjCj-ID8N2kHqK0)
 
 Endpoint `/orders` của bạn đang tải 50 đơn hàng mỗi trang.
 
@@ -33,7 +33,7 @@ Vấn đề **N+1** trong **ORM (Object-Relational Mapping)** thường xu�
 
 **Lời khuyên:** Chỉ nên tìm đến các **design pattern** phức tạp hơn khi và chỉ khi câu lệnh **`JOIN`** thực sự không thể giải quyết được bài toán của bạn.
 
-![[Pasted image 20260622173111.png]]
+![Pasted image 20260622173111.png](https://lh3.googleusercontent.com/d/19Nzi-ESzmxSE7dxYs_6J3A5XBjMeLMZC)
 
 
 2. **Tại sao DataLoader lại là một "cái bẫy"?**

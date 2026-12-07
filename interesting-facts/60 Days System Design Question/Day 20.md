@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your checkout service calls a 3rd-party fraud-check API on every order.
 
 
-![[Pasted image 20260721140541.png]]
+![Pasted image 20260721140541.png](https://lh3.googleusercontent.com/d/1xYI346Mebe5DpH2UMQxOO1BZlmUF3Q7U)
 
 ### Khi một Dependency "ốm yếu" kéo sập cả hệ thống của bạn
 
@@ -41,7 +41,7 @@ Nếu team của bạn đã từng gặp trường hợp một **downstream serv
 
 
 
-![[Pasted image 20260721140531.png]]
+![Pasted image 20260721140531.png](https://lh3.googleusercontent.com/d/1m_Fesq3RBOopHTw6hD_eyZyFBJYZVv0n)
 ### Tại sao D lại thắng (Circuit Breaker + Bulkhead)?
 
 Hai pattern này giải quyết hai cơ chế lỗi khác nhau, và bạn cần cả hai để đảm bảo tính **resilience** (khả năng chịu lỗi) cho hệ thống.

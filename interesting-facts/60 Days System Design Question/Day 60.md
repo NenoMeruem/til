@@ -3,7 +3,7 @@
 ### You’re designing the architecture for a new SaaS platform from scratch.
 
 
-![[Pasted image 20261202173957.png]]
+![Pasted image 20261202173957.png](https://lh3.googleusercontent.com/d/1tGX1LL9nzgZWW9K7qSUhMENn5aLum_Tc)
 
 
 
@@ -78,7 +78,7 @@ Event-driven là một dạng **optimization** (tối ưu hóa) cho một hệ t
  **B) Modular Monolith — Lựa chọn chính xác**
 
 
-![[Pasted image 20261202174114.png]]
+![Pasted image 20261202174114.png](https://lh3.googleusercontent.com/d/1Vnd4AOTCc1Ur9g8-ebNOZf_fvFkk-d2T)
 
 Rào cản lớn nhất lúc này không phải là **scale** (khả năng mở rộng), mà là quỹ thời gian 3 tháng ngắn ngủi cùng sự mơ hồ về ranh giới nghiệp vụ.
 

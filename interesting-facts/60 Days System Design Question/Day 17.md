@@ -4,7 +4,7 @@ Tags: #system-design
 
 ### Your Kafka consumer is processing 800 events/sec.
 
-![[Pasted image 20260708165407.png]]
+![Pasted image 20260708165407.png](https://lh3.googleusercontent.com/d/12O4odaK6zrf8w0JUts-PE0VNF2VdJPO6)
 
 
 
@@ -42,7 +42,7 @@ Hãy đưa ra lựa chọn của bạn 👇
 
 
 ### Tại sao giải pháp D lại giành chiến thắng?
-![[Pasted image 20260708170219.png]]
+![Pasted image 20260708170219.png](https://lh3.googleusercontent.com/d/1s3GUW8uQXX2Y1NLZh17GrONTTB0AhNNj)
 
 Thỏa thuận mức dịch vụ (SLA) yêu cầu các sự kiện (events) phải được xử lý — không được làm mất (dropped) cũng không được gây tắc nghẽn (blocked). Yêu cầu này loại bỏ ngay lập tức phương án A và B.
 

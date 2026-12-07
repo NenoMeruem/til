@@ -3,7 +3,7 @@
 ### Your payment service charged a customer twice.
 
 
-![[Pasted image 20261202173817.png]]
+![Pasted image 20261202173817.png](https://lh3.googleusercontent.com/d/1pAsqBtDmbCXKhQ1NgpzaYckwzdUX2Cpa)
 
 
 
@@ -35,7 +35,7 @@ Quên chuyện lưu key đi. Hãy ghi **payment intent** (ý định thanh toán
 
 **A) Client-generated keys (Key do Client tự sinh) — ✅ TIÊU CHUẨN VÀNG (GOLD STANDARD) CHO CÁC API NGOÀI (EXTERNAL APIs)**
 
-![[Pasted image 20261202173941.png]]
+![Pasted image 20261202173941.png](https://lh3.googleusercontent.com/d/1ke-Bs2YAzPjFnmm0QtAJFgwhDaFWj9Sp)
 
 Đây là cách Stripe và Braintree đang làm. Lý do: **Client là bên sở hữu `intent` (ý định giao dịch), nên Client sẽ sở hữu key (Idempotency Key).**
 

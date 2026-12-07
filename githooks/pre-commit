@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Native Git pre-commit hook:
+# Syncs embedded local images in staged .md files to Google Drive,
+# updates links, cleans up local images, blocks orphan staged images,
+# and mirrors staged .md files to Google Drive.
+#
+# Escape hatches:
+#   SKIP_GDRIVE_SYNC=1 git commit -m "..."
+#   git commit --no-verify -m "..."
+
+if [[ "${SKIP_GDRIVE_SYNC:-0}" == "1" ]]; then
+  echo "[pre-commit] SKIP_GDRIVE_SYNC=1 detected. Skipping Google Drive sync."
+  exit 0
+fi
+
+REPO_ROOT="$(git rev-parse --show-toplevel)"
+SCRIPT_PATH="${GDRIVE_SYNC_SCRIPT:-$REPO_ROOT/tools/gdrive_sync.py}"
+
+if [[ ! -f "$SCRIPT_PATH" ]]; then
+  echo "[pre-commit] Error: Sync script not found at $SCRIPT_PATH" >&2
+  exit 1
+fi
+
+if [[ -n "${GDRIVE_SYNC_PYTHON:-}" ]]; then
+  PYTHON_BIN="$GDRIVE_SYNC_PYTHON"
+elif [[ -x "$REPO_ROOT/.venv/bin/python" ]]; then
+  PYTHON_BIN="$REPO_ROOT/.venv/bin/python"
+else
+  PYTHON_BIN="$(command -v python3 || true)"
+fi
+
+if [[ -z "$PYTHON_BIN" ]]; then
+  echo "[pre-commit] Error: Python 3 interpreter not found. Please create .venv or install python3." >&2
+  exit 1
+fi
+
+if [[ "${GDRIVE_SYNC_DRY_RUN:-0}" == "1" ]]; then
+  exec "$PYTHON_BIN" "$SCRIPT_PATH" --staged --non-interactive --repo-root "$REPO_ROOT" --dry-run
+else
+  exec "$PYTHON_BIN" "$SCRIPT_PATH" --staged --non-interactive --repo-root "$REPO_ROOT"
+fi

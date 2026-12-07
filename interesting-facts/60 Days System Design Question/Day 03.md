@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Bài toán Rate Limiting: Tại sao hệ thống của bạn đang "thở oxy"?
 
-![[Pasted image 20260623111723.png]]
+![Pasted image 20260623111723.png](https://lh3.googleusercontent.com/d/1O5n-HI4c7Jrcik3G_1wsh5p7pwXnX-3d)
 
 Bạn đang vận hành một hệ thống SaaS API. Endpoint `POST /v1/messages`chính là "cần câu cơm" của bạn.
 
@@ -33,7 +33,7 @@ Cả 4 thuật toán trên đều đang được sử dụng rộng rãi trong p
 
 Dưới đây là lý do tại sao thuật toán này giành chiến thắng và tại sao ba phương án còn lại thường là "cái bẫy" đối với các kỹ sư:
 
-![[Pasted image 20260623112001.png]]
+![Pasted image 20260623112001.png](https://lh3.googleusercontent.com/d/1SfSMnjm5Acg7VAuX5z9ujWz27wMqDJUV)
 
 
 1. **Tại sao C (Token Bucket) lại tối ưu?**

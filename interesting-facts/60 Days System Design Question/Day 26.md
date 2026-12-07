@@ -5,7 +5,7 @@ Tags: #system-design
 ### Your cache and DB are out of sync. Again.
 
 
-![[Pasted image 20260817141836.png]]
+![Pasted image 20260817141836.png](https://lh3.googleusercontent.com/d/1aENWYBXTYImj6ffFPGRtOc4mMkJ4-6yM)
 
 
 
@@ -39,7 +39,7 @@ Nếu team của bạn hay tranh cãi về vấn đề này trong các buổi de
 
 **Đáp án: D — Dual-write (Ghi song song) kết hợp với Outbox Pattern**
 
-![[Pasted image 20260817142100.png]]
+![Pasted image 20260817142100.png](https://lh3.googleusercontent.com/d/13qJR0yi7zR2LvmpwHCLW0QwPmdawRfc8)
 
 
 Bản chất của bài toán không nằm ở việc *"phải ghi vào đâu trước"* — mà là *"điều gì sẽ xảy ra nếu một thao tác ghi thành công nhưng thao tác còn lại thất bại?"*

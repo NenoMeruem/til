@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your data team just got a new SLA: surface fraud signals within 500ms of a transaction.
 
 
-![[Pasted image 20261015171553.png]]
+![Pasted image 20261015171553.png](https://lh3.googleusercontent.com/d/1UIsiAm_qlzfYMYvT3P0QbuCTPwu6sesW)
 
 
 
@@ -32,7 +32,7 @@ Chọn đi — **A, B, C, hay D** — và giải thích tại sao? Phân tích c
 
 **Tại sao Apache Flink (B) là lựa chọn chiến thắng:**
 
-![[Pasted image 20261015171725.png]]
+![Pasted image 20261015171725.png](https://lh3.googleusercontent.com/d/1_eBBYrgni6QD-sAQehb_7kKuBjxz53cA)
 
 Flink là một **streaming engine** thực thụ — xử lý theo từng **event-by-event (sự kiện theo thời gian thực)** chứ không phải gom thành **batch**. Mọi **transaction (giao dịch)** đều kích hoạt quá trình xử lý ngay tại thời điểm nó đổ về. **Latency (Độ trễ)**: Dưới 50ms (sub-50ms) từ đầu đến cuối (end-to-end) nếu được **tune (tinh chỉnh)** đúng cách. Ở mức tải 8.000 events/sec, Flink xử lý mượt mà không hề nao núng. Cơ chế **Exactly-once semantics (Ngữ cảnh xử lý đúng-một-lần)** đảm bảo các **fraud signal (tín hiệu gian lận)** của bạn không bị tính trùng lặp khi một **node** gặp sự cố (**fail**). **Model** phát hiện gian lận viết bằng Python có thể **integrate (tích hợp)** thông qua **PyFlink** hoặc một **sidecar microservice**. **Watermark model** của Flink xử lý cực kỳ gọn gàng các **out-of-order events (sự kiện đến lệch thứ tự)** — điều cực kỳ quan trọng khi các transaction đến từ nhiều **distributed payment processors (cổng thanh toán phân tán)** khác nhau vốn có hiện tượng **clock skew (lệch đồng hồ hệ thống)**.
 

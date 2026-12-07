@@ -5,7 +5,7 @@ Tags: #system-design
 ### Your CDN saved you from explaining a 400ms load time to your VP.
 
 
-![[Pasted image 20261026114553.png]]
+![Pasted image 20261026114553.png](https://lh3.googleusercontent.com/d/1j7Z3hSQ2vPh6E8gaYPmsSWYZdoGE2to5)
 
 
 
@@ -32,7 +32,7 @@ Hãy chọn A, B, C, hoặc D — và chia sẻ luôn câu chuyện "cười ra 
 
 
 **A — Anycast kết hợp stale-while-revalidate và event-driven purge — Giải pháp tối ưu**\
-![[Pasted image 20261026135332.png]]
+![Pasted image 20261026135332.png](https://lh3.googleusercontent.com/d/12-B8-bXmO7m8d5nCg24ckxsut6Z6evGO)
 *   **Anycast:** Định tuyến cùng một địa chỉ IP từ nhiều điểm hiện diện (PoP - Point of Presence). Giao thức BGP sẽ tự động điều hướng từng user (người dùng) đến edge server (máy chủ biên) gần họ nhất. User ở Tokyo sẽ kết nối thẳng đến Tokyo — chứ không phải Virginia.
 *   **Stale-while-revalidate (SWR):** Phục vụ ngay lập tức phiên bản đang được cache (lưu trữ tạm thời), đồng thời fetch (tải) bản mới về ở background (chạy ngầm). Người dùng sẽ không bao giờ phải chịu độ trễ chờ đợi khi xảy ra cache miss.
 *   **Event-driven purge (Xóa cache dựa trên sự kiện):** Pipeline CI/CD của bạn sẽ gọi API của Cloudflare hoặc CloudFront tại mỗi lần deploy (triển khai), chỉ định chính xác các static asset (tài nguyên tĩnh) vừa thay đổi. Không cần thao tác thủ công, không bấm nhầm môi trường, không còn những cú "lỡ tay" lúc 2 giờ sáng.

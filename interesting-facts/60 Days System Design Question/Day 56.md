@@ -3,7 +3,7 @@
 ### Your background job ran for 4 minutes and nobody knows if it finished.
 
 
-![[Pasted image 20261202164048.png]]
+![Pasted image 20261202164048.png](https://lh3.googleusercontent.com/d/1L1HjYBLLzYOjYwVItNixCmsGnOyQoxjW)
 
 
 ### Background job của bạn chạy suốt 4 phút và chẳng ai biết nó đã xong chưa.
@@ -36,7 +36,7 @@ Hãy chọn một — **A, B, C, hoặc D** — và cho tôi biết lý do tại
 
 **A) Polling (Gửi request định kỳ) — Lựa chọn tối ưu cho đa số trường hợp**
 
-![[Pasted image 20261202164533.png]]
+![Pasted image 20261202164533.png](https://lh3.googleusercontent.com/d/1XOkVVgDhK2EypI2mkY9CaqTTTtW9-EvM)
 
 Cơ chế này do **client** kiểm soát, mang tính **stateless** (không lưu trạng thái phía client) và dễ dàng **scale** (mở rộng) độc lập. Server không cần bận tâm việc client ngắt kết nối, retry (thử lại) hay crash — job cứ chạy và endpoint trả về status cứ thế phục vụ các truy vấn. 
 

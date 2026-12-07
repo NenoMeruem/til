@@ -2,7 +2,7 @@ Nodes: [[60 Days System Design Question]]
 Tags: #system-design
 ### Tránh Double-Charge (Trừ tiền trùng lặp) khi Client gửi Request nhiều lần
 
-![[Pasted image 20260623150219.png]]
+![Pasted image 20260623150219.png](https://lh3.googleusercontent.com/d/13a3sOwHHslRFi45553GaV1roNk80W-77)
 
 Người dùng nhấn nút "Pay $499" tại màn hình thanh toán.
 Biểu tượng loading (spinner) cứ xoay mãi. Họ nhấn thêm lần nữa, rồi thêm lần nữa.
@@ -31,7 +31,7 @@ _(Phân tích chi tiết sẽ được giải đáp ở phần bình luận, bao
 
 1. Đáp án: B — Header `Idempotency-Key` ✅
 
-![[Pasted image 20260623113320.png]]
+![Pasted image 20260623113320.png](https://lh3.googleusercontent.com/d/11otCgynrhy-7u7uslAUnrw86oPZ3Bt-l)
 
 Dưới đây là lý do tại sao phương án này tối ưu, đồng thời chỉ ra tại sao 3 phương án còn lại thường là những "sai lầm kinh điển" mà tôi từng gặp trong các buổi họp *post-mortem* (phân tích sự cố sau vận hành).
 

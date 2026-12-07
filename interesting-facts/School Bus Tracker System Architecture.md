@@ -112,14 +112,14 @@ Mục tiêu của chúng tôi là xây dựng một cơ sở dữ liệu bao g�
 Để giải quyết bài toán này, chúng ta sẽ sử dụng các phương pháp **đánh chỉ mục không gian địa lý (geospatial indexing)**. Dưới đây là hai hướng tiếp cận chính được minh họa trong hình bên dưới:
 
 
-![[Pasted image 20260622162053.png]]
+![Pasted image 20260622162053.png](https://lh3.googleusercontent.com/d/1kl3bVVVj92CE4VOFonTFd31lxnPTdpQN)
 
 
 ### Phương pháp phân mảnh lưới đều (Evenly Divided Grid)
 
 Một cách tiếp cận đơn giản và hiệu quả là chia không gian bản đồ thành các ô lưới (grid) nhỏ, có kích thước bằng nhau. Trong hệ thống này, mỗi ô lưới có thể chứa nhiều căn nhà, và mọi căn nhà trên bản đồ sẽ được gán (assign) vào một ô lưới cụ thể.
 
-![[Pasted image 20260622162113.png]]
+![Pasted image 20260622162113.png](https://lh3.googleusercontent.com/d/1ADygW2p1udOUnTleRMXc7RtDR3LvgeG4)
 
 
 Tuy nhiên, phương pháp này có thể không phù hợp với các **business requirements** (yêu cầu nghiệp vụ) hiện tại do một hạn chế lớn: sự phân bổ dữ liệu về các căn hộ (house distribution) có sự chênh lệch rất lớn. Chúng ta cần khả năng kiểm soát **granularity** (độ phân mảnh) của các lưới (grids) một cách chính xác hơn để đảm bảo các **notification latency** (độ trễ thông báo) đạt đúng mục tiêu đề ra.
@@ -130,7 +130,7 @@ Geohash là một giải pháp tối ưu hơn so với việc chia lưới đề
 
 Đầu tiên, thuật toán sẽ chia bề mặt Trái đất thành bốn **quadrants** (phần tư) dựa trên kinh tuyến gốc và đường xích đạo.
 
-![[Pasted image 20260622162158.png]]
+![Pasted image 20260622162158.png](https://lh3.googleusercontent.com/d/1LxSZc6fL6jTMsMhm1MVwCIcLdoGRxkmJ)
 
 
 **Quy tắc phân vùng tọa độ:**
@@ -213,11 +213,11 @@ Với Quadtree, chúng ta xây dựng một cấu trúc cây (tree structure) n�
 
 Hình ảnh dưới đây mô phỏng quá trình phân vùng thế giới thành một cấu trúc Quadtree. Giả sử thế giới này chứa 200 triệu căn nhà (đây chỉ là con số giả định để minh họa cách sử dụng).
 
-![[Pasted image 20260622162930.png]]
+![Pasted image 20260622162930.png](https://lh3.googleusercontent.com/d/1OPF6BlN6bhujhSmIdDr4xd0e1iVOLl7g)
 
 Node gốc (root node) đại diện cho toàn bộ bản đồ thế giới. Node này được chia đệ quy (recursively) thành 4 góc phần tư (quadrants) cho đến khi không còn node nào chứa quá 100 doanh nghiệp.
 
-![[Pasted image 20260622162948.png]]
+![Pasted image 20260622162948.png](https://lh3.googleusercontent.com/d/1e1ddqvftqNXA6xGcyhduCOyJaw_4qH-7)
 
 
 ### Cách truy vấn các doanh nghiệp lân cận bằng Quadtree
@@ -234,7 +234,7 @@ Sau khi Quadtree đã được xây dựng, quá trình tìm kiếm sẽ bắt �
 **3. Ví dụ thực tế về Quadtree**  
 Yext cung cấp một minh họa về cách xây dựng Quadtree tại khu vực Denver. Mục tiêu của chúng ta là tối ưu hóa không gian: tạo ra các **lưới (grids)** nhỏ hơn, chi tiết hơn cho các khu vực có **mật độ cao (dense areas)** và các lưới lớn hơn cho các khu vực có **mật độ thấp (sparse areas)**.
 
-![[Pasted image 20260622163013.png]]
+![Pasted image 20260622163013.png](https://lh3.googleusercontent.com/d/13FopSFdu3Uw7lES0cAjyF7Jz9zBXE_UG)
 
 
 ### Phân tích hạn chế của Quadtree
@@ -282,7 +282,7 @@ Redis Pub/Sub hoạt động như một **message bus** (bus truyền tin) hi�
 
 Trong thiết kế của chúng tôi, các bản cập nhật vị trí (location updates) được nhận thông qua **WebSocket server**, sau đó được **publish** (xuất bản) vào một channel cụ thể của **bus** trên server Redis Pub/Sub. Các bản cập nhật mới này sau đó sẽ được **republish** (tái xuất bản) ngay lập tức tới tất cả các **subscriber**(người đăng ký/đối tượng lắng nghe) của bus đó, giúp đảm bảo việc cập nhật vị trí theo thời gian thực (real-time) trên bản đồ.
 
-![[Pasted image 20260622163231.png]]
+![Pasted image 20260622163231.png](https://lh3.googleusercontent.com/d/12iZecsoEOoNk5uVCBwLXtKdJRwlFmIuu)
 
 #### Cơ chế truyền tải dữ liệu vị trí (Location Update Delivery)
 
@@ -312,7 +312,7 @@ Dựa trên các phân tích trước đó, chúng ta sẽ sử dụng **GeoHas
 
 **Parent Table**
 
-![[Pasted image 20260622163332.png]]
+![Pasted image 20260622163332.png](https://lh3.googleusercontent.com/d/1YGEefo_l8AaQkZwpohYM8U8U6dqhp1YH)
 
 ### Tối ưu hóa dữ liệu và thiết kế Schema trong DynamoDB
 
@@ -325,12 +325,12 @@ Bảng này được chuẩn hóa (normalize) bằng cách sử dụng `student
 
 Bảng này bao gồm một trường **GeoHash** để xác định block địa lý mà học sinh thuộc về. Ngoài ra, các trường **Latitude** (Vĩ độ) và **Longitude** (Kinh độ) thể hiện vị trí nhà của học sinh, được sử dụng để tính toán khoảng cách ước tính đến điểm đến.
 
-![[Pasted image 20260622163404.png]]
+![Pasted image 20260622163404.png](https://lh3.googleusercontent.com/d/14aqFMbXiw9hbuIXnZPlCO4WZdgv0wkC6)
 
 Hơn nữa, cần thiết lập một **Global Secondary Index (GSI)** với `geohash` là **Partition Key (PK)** và `bus_id` là **Sort Key (SK)**. GSI này giúp hỗ trợ các truy vấn nhắm vào những khu vực địa lý cụ thể cho một tuyến xe buýt nhất định. Đồng thời, nó cũng được sử dụng để thông báo cho phụ huynh về thời điểm xe buýt đến (như sẽ đề cập chi tiết trong phần "Lưu trữ lịch sử vị trí xe buýt").
 
 #### Bảng Lịch sử vị trí xe buýt (Bus Location History Table)
-![[Pasted image 20260622163412.png]]
+![Pasted image 20260622163412.png](https://lh3.googleusercontent.com/d/1tX7Ch78l7s03MCFQrEYV7fo6YIKiTU03)
 
 Bảng này tách biệt các thuộc tính vĩ độ và kinh độ để hiển thị vị trí xe buýt trên bản đồ một cách chính xác nhất, đáp ứng nhu cầu theo dõi của phụ huynh.
 
@@ -347,7 +347,7 @@ Sau khi đã phân tích từng thành phần (component) của hệ thống, ch
 5. **Cập nhật cơ sở dữ liệu (Database Updates):** Sau cùng, dữ liệu vị trí sẽ được lưu trữ bền vững vào **Database** (dạng lịch sử hành trình).
 6. **Nhận diện vị trí địa lý (Geo-Location Awareness):** Khi xe buýt di chuyển vào một vùng **GeoHash** mới, hệ thống sẽ tự động kích hoạt thông báo cho tất cả phụ huynh đang sinh sống hoặc theo dõi trong khu vực đó.
 
-![[Pasted image 20260622163448.png]]
+![Pasted image 20260622163448.png](https://lh3.googleusercontent.com/d/1gOilrNOsr1UAW6P0oi2l2dNfDK5COtcx)
 
 1. **WebSocket Gateway:** Chúng tôi sử dụng AWS Managed WebSocket Gateway để thiết lập kết nối song công (full-duplex) qua WebSocket, cho phép đẩy (push) các bản cập nhật vị trí theo chu kỳ 2 giây/lần.
 
@@ -359,7 +359,7 @@ Kiến trúc nêu trên đã giải quyết hiệu quả các mục tiêu ban đ
 
 ### Kiến trúc cập nhật vị trí xe buýt và thông báo cho người dùng
 
-![[Pasted image 20260622163556.png]]
+![Pasted image 20260622163556.png](https://lh3.googleusercontent.com/d/1sJyHasfCCj1SGDlhO8Oynme2uATi2ErG)
 
 **Quy trình xử lý luồng dữ liệu (Data Stream) và thông báo:**
 
@@ -375,7 +375,7 @@ Khi đẩy dữ liệu vào Queue, cần bao gồm cả vị trí vừa nhận �
 
 ### Kiến trúc Lưu trữ Lịch sử Vị trí Xe buýt
 
-![[Pasted image 20260622163622.png]]
+![Pasted image 20260622163622.png](https://lh3.googleusercontent.com/d/1gVFFk4nqsHL3httTe_xC9yCgea_n5btb)
 
 **Quy trình xử lý dữ liệu từ SQS:**  
 Dữ liệu vị trí được đẩy vào hàng đợi (queue) sẽ được một **Lambda worker** tiêu thụ (consume). Sau đó, worker này thực hiện lưu trữ vào cơ sở dữ liệu (Database) bao gồm các trường thông tin: ID của xe buýt và tọa độ (kinh độ - vĩ độ).
@@ -389,7 +389,7 @@ Dữ liệu vị trí được đẩy vào hàng đợi (queue) sẽ được m�
 
 
 ### Thiết kế luồng Thông báo (Notification Flow Design)
-![[Pasted image 20260622163658.png]]
+![Pasted image 20260622163658.png](https://lh3.googleusercontent.com/d/1u_WgS0rqVMmEy3pZEnVNESJV74YgK94i)
 
 #### Kiến trúc luồng Thông báo (Notification Flow Architecture)
 
@@ -402,14 +402,14 @@ Thiết kế này đảm bảo khả năng truyền tin theo thời gian thực 
 
 #### Kiến trúc tổng thể (End-to-End Architecture)
 
-![[Pasted image 20260622163705.png]]
+![Pasted image 20260622163705.png](https://lh3.googleusercontent.com/d/1sNJbegJHFwjNzcpVmyKFp47vzvep1-bM)
 
 Kiến trúc này thoạt nhìn có vẻ phức tạp do bao gồm nhiều tầng xử lý, vì vậy bạn nên dành thời gian nghiên cứu kỹ từng thành phần để nắm bắt luồng dữ liệu (**data flow**) và cơ chế vận hành của toàn hệ thống.
 
 **Thiết kế hệ thống (Luồng chức năng của ứng dụng phụ huynh):**  
 Kiến trúc của ứng dụng phụ huynh có độ phức tạp thấp hơn so với luồng chức năng của xe buýt (Bus Flow) và có thể được minh họa trực quan qua một sơ đồ khối duy nhất.
 
-![[Pasted image 20260622163758.png]]
+![Pasted image 20260622163758.png](https://lh3.googleusercontent.com/d/13CxsgbshLUoNsRySXNiD9xds7z1A9Dz4)
 
 
 ### Quy trình xử lý khi ứng dụng khởi chạy

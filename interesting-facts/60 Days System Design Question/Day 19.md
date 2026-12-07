@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your checkout endpoint has a 400ms P95. Profiling shows 70% of that is DB reads.
 
 
-![[Pasted image 20260715145814.png]]
+![Pasted image 20260715145814.png](https://lh3.googleusercontent.com/d/1D-b7EIkyfVGGWf9ZwOTjbDL9Ku1TiIS1)
 
 
 
@@ -43,7 +43,7 @@ Nếu đội ngũ của bạn từng thêm read replica và mất cả tuần đ
 
 ### Why A wins:
 
-![[Pasted image 20260715150701.png]]
+![Pasted image 20260715150701.png](https://lh3.googleusercontent.com/d/17Pj7PSjmmoeILwz1iK5f0u5VzuIirEIZ)
 
 Sau khi user thực hiện một thao tác ghi (write), các thao tác đọc (read) ngay sau đó sẽ được định tuyến (route) trực tiếp về **Primary node** trong một khoảng thời gian ngắn — thường là vài giây hoặc cho đến khi **replica lag** (độ trễ đồng bộ) được xử lý xong. Tất cả các request đọc khác vẫn sẽ truy xuất từ **Replica node**. Nhờ cơ chế này, hiệu năng hệ thống được tối ưu hóa cho đại đa số lưu lượng truy cập (traffic).
 

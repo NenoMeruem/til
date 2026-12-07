@@ -2,7 +2,7 @@ Nodes: [[60 Days System Design Question]]
 Tags: #system-design
 ### You’re running 3 workloads against the same Postgres RDS instance. max_connections = 300
 
-![[Pasted image 20260626110337.png]]
+![Pasted image 20260626110337.png](https://lh3.googleusercontent.com/d/1pw4e6ki9FfLK9CUgXtlpoHUrFvG-DXcM)
 
 ### Bài toán: Khi tài nguyên DB không đủ gánh workload
 
@@ -34,7 +34,7 @@ Nếu team bạn từng rơi vào cảnh "cháy nhà" vì lỗi `Postgres: too m
 
 ### Đáp án: B — Cấu hình PgBouncer chế độ *Session* cho Worker + chế độ *Transaction* cho REST API ✅
 
-![[Pasted image 20260626111218.png]]
+![Pasted image 20260626111218.png](https://lh3.googleusercontent.com/d/1DAXUGJQJDIG0gND1XHRbXDnx6EdM2pi0)
 
 Đây chính là câu hỏi giúp phân biệt giữa những kỹ sư đã thực chiến vận hành PgBouncer trên môi trường Production và những người chỉ đọc tài liệu lý thuyết. Dưới đây là phân tích chi tiết:
 

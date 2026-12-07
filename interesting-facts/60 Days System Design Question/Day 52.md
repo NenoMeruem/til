@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Your API just shipped a breaking change.
 
-![[Pasted image 20261202155138.png]]
+![Pasted image 20261202155138.png](https://lh3.googleusercontent.com/d/1UiSJXhyi0ZWHKewJfVeSikFTZzxVlqdL)
 
 
 
@@ -58,7 +58,7 @@ Tuy nhiên, việc `cache invalidation` (xóa/làm mới cache) sẽ trở nên 
 
 **D — Content negotiation: Chuẩn spec, sai thực tế**
 
-![[Pasted image 20261202155822.png]]
+![Pasted image 20261202155822.png](https://lh3.googleusercontent.com/d/1ISOPNxNJ3rHjpdVjNICmng_cyL5YeNTN)
 
 Dùng `Accept: application/vnd.api.v2+json` là đúng với thiết kế ban đầu của HTTP spec. Bạn đang yêu cầu một `representation` (sự thể hiện) cụ thể của tài nguyên, chứ không phải đổi sang một route khác. Về mặt ngữ nghĩa (`semantic`), đây là cách chuẩn xác nhất.
 Nhưng trong thực tế: Việc parse `Accept header` ở các thư viện client rất thiếu đồng bộ. Các `middleware` đôi khi tự ý lọc bỏ header một cách âm thầm. Một client cấu hình sai sẽ nhận lại mã lỗi `406 Not Acceptable` mà chẳng có một thông báo lỗi rõ ràng nào trỏ đến trường version cả. Ngay cả GitHub hồi đầu cũng thử dùng content negotiation cho API của họ, rồi cuối cùng cũng phải quay xe sang dùng URL versioning. Điều đó đủ để nói lên tất cả.

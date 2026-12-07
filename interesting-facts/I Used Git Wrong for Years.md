@@ -36,7 +36,7 @@ Một khi đã hiểu được điều đó, các lệnh (commands) không còn 
 Và việc sửa lỗi cũng trở nên dễ dàng hơn rất nhiều.
 
 
-![Image](images/I%20Used%20Git%20Wrong%20for%20Years/Pasted%20image%2020260615163315.png)
+![Image](https://lh3.googleusercontent.com/d/1TJoIMx3rZx1MBl60msH7j0sYIX1E6Kki)
 
 ### Mẹo #1: `git status` là lệnh quan trọng nhất
 Điều này nghe có vẻ hiển nhiên, nhưng tôi đã từng phớt lờ nó trong nhiều năm.

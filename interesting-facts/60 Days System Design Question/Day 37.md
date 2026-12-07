@@ -3,7 +3,7 @@ Tags: #system-design
 ### Two users edit the same document at 9:03 AM.
 
 
-![[Pasted image 20260908134510.png]]
+![Pasted image 20260908134510.png](https://lh3.googleusercontent.com/d/1nwbX35zcCXCX4bvCUyRWBehjsPdb-8pz)
 
 
 
@@ -34,7 +34,7 @@ Chọn đi — A, B, C hay D — và cho tôi biết lý do tại sao. Tôi sẽ
 
 **Đáp án: C — CRDTs** *(nhưng câu trả lời thực tế còn phụ thuộc vào conflict model của bạn — xem chi tiết bên dưới).*
 
-![[Pasted image 20260908134638.png]]
+![Pasted image 20260908134638.png](https://lh3.googleusercontent.com/d/1LnAkObQ7TKOrPzq5rDrp-776qFQ44Ad4)
 
 
 C — CRDTs là "vua" ở quy mô lớn (scale)

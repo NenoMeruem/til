@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Your API response went from 320ms to 95ms after a CDN switch.
 
-![[Pasted image 20260907140310.png]]
+![Pasted image 20260907140310.png](https://lh3.googleusercontent.com/d/1a1NHK8WRvUOl5x_pemkhrkgT9DZpDS8k)
 
 
 **API Response time của bạn đột ngột giảm từ 320ms xuống còn 95ms chỉ sau một cú đổi CDN.**
@@ -34,7 +34,7 @@ Nếu team của bạn đang tranh luận về cấu hình CDN hay việc nâng 
 
 **Đáp án: D — Dùng HTTP/3 cho client, dùng HTTP/2 cho origin server**
 
-![[Pasted image 20260907143533.png]]
+![Pasted image 20260907143533.png](https://lh3.googleusercontent.com/d/1AI5dimLgaOfjJs4JvzS5xfPE5mnlZZiq)
 
 Bài toán cốt lõi nằm ở **"chặng cuối" (last mile)**. Các thiết bị di động (mobile client) hoạt động trên các kết nối mạng hay bị rớt gói tin (lossy connection) chính là nơi giao thức TCP bộc lộ điểm yếu chết người.
 

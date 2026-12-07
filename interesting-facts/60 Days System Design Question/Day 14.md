@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### You’re shipping a rewrite of your checkout write path on Friday.
 
-![[Pasted image 20260626143036.png]]
+![Pasted image 20260626143036.png](https://lh3.googleusercontent.com/d/1hlDIxWOfY4TIz19UYH9A5Ci6vXA3uV7I)
 
 
 Bạn chuẩn bị **deploy** một phiên bản **rewrite** cho luồng **checkout (write path)** vào thứ Sáu.
@@ -35,7 +35,7 @@ Cho tôi câu trả lời của bạn ở bên dưới nhé 👇
 
 **Đáp án: D — Feature Flag (Cờ tính năng) ✅**
 
-![[Pasted image 20260626145043.png]]
+![Pasted image 20260626145043.png](https://lh3.googleusercontent.com/d/1pTNqm8R-OPrpAHB-tIEajFFcrpZ7iu85)
 
 Dưới đây là lý do tại sao phương án D chiến thắng, và tại sao ba phương án còn lại trông có vẻ hợp lý nhưng thực chất lại tiềm ẩn rủi ro lớn khi liên quan đến hệ thống thanh toán (tiền tệ):
 

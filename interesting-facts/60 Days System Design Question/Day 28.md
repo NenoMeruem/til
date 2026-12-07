@@ -4,7 +4,7 @@ Tags: #system-design
 
 ### You’re building a semantic search feature for a B2B SaaS product.
 
-![[Pasted image 20260819102250.png]]
+![Pasted image 20260819102250.png](https://lh3.googleusercontent.com/d/1m5N6nCFX3VzBdX8ZE37OFXVhettSZ0DV)
 
 Bạn đang xây dựng một tính năng **semantic search (tìm kiếm ngữ nghĩa)** cho một sản phẩm B2B SaaS.
 
@@ -31,7 +31,7 @@ Nếu đây là chủ đề tranh luận mà team bạn đang chuẩn bị đố
 
 **Lý do Qdrant là lựa chọn chiến thắng (Why D wins):**
 
-![[Pasted image 20260819104409.png]]
+![Pasted image 20260819104409.png](https://lh3.googleusercontent.com/d/1JPTVZNkBNWI_g8uio8sbes58YyTpBqhB)
 
 Qdrant được thiết kế chuyên biệt (purpose-built) cho đúng loại workload này. Với phần lõi (core) viết bằng **Rust**, nó mang lại **latency (độ trễ) thấp** và **quản lý memory (bộ nhớ) ổn định** ngay cả dưới tải cao. Ở mức 300 request/giây (req/s), bạn cần một **index** có khả năng xử lý đồng thời các truy vấn **ANN (Approximate Nearest Neighbor - Tìm kiếm gần đúng nhất)** mà không bị suy giảm hiệu năng — và thuật toán **HNSW (Hierarchical Navigable Small World)** của Qdrant đã được tối ưu cực tốt cho việc này.
 

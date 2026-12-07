@@ -7,7 +7,7 @@ Tags: #system-design
 ### Your AI agent remembered the user’s name.
 
 
-![[Pasted image 20261026113928.png]]
+![Pasted image 20261026113928.png](https://lh3.googleusercontent.com/d/17-_Pq95R6IxRG2MvS8rGB2_4-Wc1jqoT)
 
 
 
@@ -39,7 +39,7 @@ Dưới đây là bản dịch sang tiếng Việt, sử dụng các thuật ng�
 **C — Bộ nhớ theo ngữ cảnh (Episodic Memory) kết hợp tóm tắt (Summarization)**
 
 
-![[Pasted image 20261026114510.png]]
+![Pasted image 20261026114510.png](https://lh3.googleusercontent.com/d/1hZAJ1kSdpZ0QLO0UAxxHTAKHtWsPRqNB)
 
 
 **Giải pháp tối ưu cho các tác vụ Agent (Task-oriented Agents).** Luồng hoạt động (pattern):

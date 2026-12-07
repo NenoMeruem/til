@@ -5,7 +5,7 @@ Tags: #system-design
 
 ### You’re running a content recommendation feed. 50M users.
 
-![[Pasted image 20260626113331.png]]
+![Pasted image 20260626113331.png](https://lh3.googleusercontent.com/d/12f_WeYfwicq3Bd9K7Y7SBTW-O266WdEc)
 
 ### Bài toán: Tối ưu hóa API kiểm tra "đã xem bài viết" khi database quá tải
 

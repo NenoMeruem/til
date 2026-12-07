@@ -3,7 +3,7 @@ Tags: #system-design
 # Your React dashboard freezes for 4 seconds every time a user uploads a CSV.
 
 
-![[Pasted image 20261015170910.png]]
+![Pasted image 20261015170910.png](https://lh3.googleusercontent.com/d/18RA8dGGlBbrybjvp26W1G19-CWfwsqE7)
 
 
 
@@ -42,7 +42,7 @@ Hãy chọn một — **A, B, C, hay D** — và giải thích lý do tại sao.
 
  **Vì sao phương án B giành chiến thắng:**
 
-![[Pasted image 20261015171329.png]]
+![Pasted image 20261015171329.png](https://lh3.googleusercontent.com/d/1EZ_XuB8e0BRRTCMFnbiRU69eBksbmHZL)
 
 Vấn đề thực tế không nằm ở tốc độ, mà là **nó được thực thi ở đâu**. 
 

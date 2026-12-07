@@ -6,7 +6,7 @@ Tags: #system-design
 
 
 
-![[Pasted image 20260715143720.png]]
+![Pasted image 20260715143720.png](https://lh3.googleusercontent.com/d/1qr9MkBFrmEGqt14UxdiLpyIUuUiKn02o)
 
 
 ### Khi Redis Cache bị "Thundering Herd" (Hiệu ứng đàn gia súc): Database của bạn đang gặp nguy!
@@ -45,7 +45,7 @@ Nếu team của bạn từng để cache expiry làm sập database, hãy share
 **Đáp án: D — Cache pre-warming (Làm nóng bộ nhớ đệm trước) ✅**
 
 
-![[Pasted image 20260715143913.png]]
+![Pasted image 20260715143913.png](https://lh3.googleusercontent.com/d/1myDD_veI7Bw6WrZ59yS47m3hBeaivErc)
 
 Dưới đây là lý do tại sao phương án này thắng thế, và tại sao ba phương án còn lại dễ gây nhầm lẫn cho các kỹ sư:
 

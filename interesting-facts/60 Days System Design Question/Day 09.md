@@ -4,7 +4,7 @@ Tags: #system-design
 
 ### Dịch vụ `Orders` của bạn đang chạy trên một `Postgres monolith` với lưu lượng 8K `write/min` (ghi) và 40K `read/min` (đọc).
 
-![[Pasted image 20260623165759.png]]
+![Pasted image 20260623165759.png](https://lh3.googleusercontent.com/d/14O8a5eG54OXsq_Htw-88XFbxp_jhjg-L)
 
 Cùng một bộ bảng (tables), cùng một `schema`. Mọi thứ đang bắt đầu quá tải (`grinding`).
 
@@ -35,7 +35,7 @@ Hãy để lại câu trả lời của bạn 👇
 
 1. **Câu trả lời: Đáp án A — Full CQRS (Command Query Responsibility Segregation)**
 
-![[Pasted image 20260623170030.png]]
+![Pasted image 20260623170030.png](https://lh3.googleusercontent.com/d/1sY2jiB7bG-_Ezr6KOKAWGWcngOQY4c--)
 
 **Tại sao A là lựa chọn tối ưu:**
 

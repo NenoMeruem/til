@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Bài toán: Khi Event-Driven Architecture gặp lỗi "Out-of-order"
 
-![[Pasted image 20260623145334.png]]
+![Pasted image 20260623145334.png](https://lh3.googleusercontent.com/d/1CTOg4-ZRw5qpreLhNjgkoL85jo6nwSvf)
 
 Service đặt hàng của bạn publish 3 events cho mỗi order: `created`, `paid`, `cancelled`.
 
@@ -36,7 +36,7 @@ Nếu team của bạn từng tranh cãi nảy lửa về "ordering guarantees" 
 
 1. **✅ Đáp án: A — SQS FIFO kết hợp với `MessageGroupId` theo `order_id`.**
 
-![[Pasted image 20260623145751.png]]
+![Pasted image 20260623145751.png](https://lh3.googleusercontent.com/d/1KopCHZo9M8unleh47PS20XvEgEZSfvzb)
 
 **Tại sao phương án A tối ưu?**
 

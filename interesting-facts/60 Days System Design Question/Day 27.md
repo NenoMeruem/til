@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your LLM answers are wrong. Not hallucination-wrong — outdated-wrong.
 
 
-![[Pasted image 20260818115647.png]]
+![Pasted image 20260818115647.png](https://lh3.googleusercontent.com/d/1Fs1HOuNjME7cEbexOU7lRXSSzuJu-CcQ)
 
 
 
@@ -39,7 +39,7 @@ Nếu team của bạn đang tranh luận nảy lửa về RAG và Fine-tuning, 
 
 **Đáp án: A — RAG (Retrieval-Augmented Generation)**
 
-![[Pasted image 20260818142840.png]]
+![Pasted image 20260818142840.png](https://lh3.googleusercontent.com/d/1ZzdMGd4r8yXxUz5xgF3QNIy801tns5Hm)
 
 Vấn đề nằm ở tính **freshness** (độ mới của dữ liệu) — mô hình không biết những gì đã thay đổi, chứ không phải nó không hiểu domain (lĩnh vực/ngành hàng) của bạn.
 

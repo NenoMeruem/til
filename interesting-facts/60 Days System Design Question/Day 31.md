@@ -4,7 +4,7 @@ Tags: #system-design
 ### Your e-commerce platform just crossed 2M daily active users. 70% are in the US, 30% in Europe.
 
 
-![[Pasted image 20260827104323.png]]
+![Pasted image 20260827104323.png](https://lh3.googleusercontent.com/d/1NwkRYjPFvz5OoEtHbf-rR-Bttkj8N4LF)
 
 
 
@@ -42,7 +42,7 @@ Nếu team của bạn cũng từng tranh luận về bài toán tương tự, h
 
  **Tại sao phương án B giành chiến thắng:**
 
-![[Pasted image 20260827104549.png]]
+![Pasted image 20260827104549.png](https://lh3.googleusercontent.com/d/1WS2FeR61lLmhw0vEtYh4KCufXaQKyIjV)
 
 **Constraint (Ràng buộc)** chính là chìa khóa giải quyết vấn đề. Bạn không được phép **rewrite (viết lại từ đầu)** database, và bạn chỉ có vỏn vẹn 6 tuần.
 

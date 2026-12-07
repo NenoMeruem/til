@@ -2,7 +2,7 @@
 ### Your write traffic just hit 50k writes/sec. Reads are 10x that.
 
 
-![[Pasted image 20261202164654.png]]
+![Pasted image 20261202164654.png](https://lh3.googleusercontent.com/d/1MvDzYT7HowQJWQS5vkMhufPdD9aSmdFu)
 
 
 
@@ -65,7 +65,7 @@ Tính nhất quán dựa trên việc sleep (sleep-based consistency) luôn là 
 
 **Tại sao phương án C là kẻ chiến thắng (đọc từ Primary cho các luồng critical path - đường đi trọng yếu):**
 
-![[Pasted image 20261202164848.png]]
+![Pasted image 20261202164848.png](https://lh3.googleusercontent.com/d/1RMuhAMxRuF_VjYy25sfGEnMcKjondfBS)
 
 Các xác nhận thanh toán chỉ chiếm một lát cắt cực kỳ nhỏ trong tổng lượng traffic đọc (read traffic) của bạn. Bạn không hề điều hướng TẤT CẢ các lệnh đọc về Primary — mà chỉ định tuyến những lệnh đọc nào mà việc dữ liệu bị cũ (stale data) gây hại trực tiếp cho người dùng.
 

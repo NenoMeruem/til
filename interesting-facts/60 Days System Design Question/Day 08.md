@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### Bài toán: Hệ thống E-commerce Product Catalog. Sử dụng Redis đặt trước Postgres. Đạt ngưỡng 40K RPS (Requests Per Second) vào giờ cao điểm.
 
-![[Pasted image 20260623151612.png]]
+![Pasted image 20260623151612.png](https://lh3.googleusercontent.com/d/1UogMgIY4ZOtugAoFJwJiFIjOBT62iY6H)
 
 Ở môi trường Staging, Cache Hit Ratio (tỷ lệ truy vấn trúng cache) đạt 94%. Response time (thời gian phản hồi) dưới 20ms. Mọi thứ trông có vẻ rất ổn định.
 
@@ -27,7 +27,7 @@ Cache đang bị hiện tượng **Stale Data** (dữ liệu cũ/hết hạn) tr
 
 1. **✅ Đáp án: C — Cache-aside (Cơ chế đệm dữ liệu)**
 
-![[Pasted image 20260623161541.png]]
+![Pasted image 20260623161541.png](https://lh3.googleusercontent.com/d/1V70iF8kFjojMln8tKb28X-fxY_DETT4o)
 
 **Tại sao C là lựa chọn tối ưu:**
 

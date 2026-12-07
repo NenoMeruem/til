@@ -5,7 +5,7 @@ Tags: #system-design
 ### Your order processing service runs on SQS.
 
 
-![[Pasted image 20260817141118.png]]
+![Pasted image 20260817141118.png](https://lh3.googleusercontent.com/d/1NlwRgKgBbK_itDJIdXdgJtYHPwuWZaX6)
 
 
 
@@ -30,7 +30,7 @@ Nếu bài viết này khiến bạn phải suy nghĩ lại về trực giác ki
 
 **Vì sao C (Cơ chế này) thắng thế, và vì sao nó không làm hỏng UX**
 
-![[Pasted image 20260817141524.png]]
+![Pasted image 20260817141524.png](https://lh3.googleusercontent.com/d/1jdENpjW9ipYQdOVKH68fRSAjjf7Bge0i)
 
 
 Hàng đợi (queue) ngày càng phình to vì bên producer (tiến trình sản xuất message) đang áp đảo bên consumer (tiến trình tiêu thụ). 4.000 bản ghi được đẩy vào, nhưng chỉ có 200 bản ghi được xử lý xong. Bạn có scale (mở rộng) bao nhiêu consumer đi chăng nữa thì khoảng cách đó cũng không thể tự thu hẹp lại được, nhất là khi database (DB) đã ngốn tới 95% CPU.

@@ -5,7 +5,7 @@ Tags: #system-design
 ### You’re shipping an AI chat product. The LLM streams ~40 tokens/sec per user.
 
 
-![[Pasted image 20260721140831.png]]
+![Pasted image 20260721140831.png](https://lh3.googleusercontent.com/d/1r3chfIDE5OgZnAaNtUNHXody3bffQYHy)
 
 
 **Tiêu đề: Bạn đang build một sản phẩm AI Chat. LLM stream khoảng 40 tokens/giây cho mỗi user. Bạn sẽ chọn Transport Layer nào?**
@@ -41,7 +41,7 @@ Nếu team bạn sắp có buổi họp tranh luận về vấn đề này, hãy
 
 ### Tại sao SSE (Server-Sent Events) lại thắng thế?
 
-![[Pasted image 20260721141148.png]]
+![Pasted image 20260721141148.png](https://lh3.googleusercontent.com/d/13ZgBXQ0hpZN7dQjb-By2PxIhjEApkvWJ)
 
 Luồng dữ liệu ở đây là **đơn hướng (one-way)**. Server thực hiện đẩy (push) các token xuống, và client chỉ việc render. Chỉ đơn giản vậy thôi. Client không bao giờ gửi ngược lại token trong khi luồng đang chạy — nếu người dùng có input, chúng ta sẽ xử lý qua một request POST riêng biệt. Vì vậy, việc dùng WebSocket (vốn hỗ trợ **full-duplex**) cho một bài toán **half-duplex** là sự lãng phí tài nguyên không cần thiết.
 

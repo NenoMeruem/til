@@ -3,7 +3,7 @@ Tags: #system-design
 ### Order #4471 just hit your system at 14:02
 
 
-![[Pasted image 20260623171229.png]]
+![Pasted image 20260623171229.png](https://lh3.googleusercontent.com/d/10SnZc9WoHikLI2TJ6pQzDnMkJVNDW-1a)
 
 **Order #4471 vừa đổ vào hệ thống lúc 14:02. Luồng xử lý như sau:**
 
@@ -30,7 +30,7 @@ Nếu đội ngũ của bạn đã từng tranh cãi nảy lửa lúc 2 giờ s�
 
 **Đáp án: B — Orchestration Saga (Mẫu thiết kế Saga theo cơ chế Điều phối)**
 
-![[Pasted image 20260623171240.png]]
+![Pasted image 20260623171240.png](https://lh3.googleusercontent.com/d/1yLXMvuBmVA643dyqBm9PEqw9GJNGMHZL)
 
 **Tại sao phương án B tối ưu nhất?**
 

@@ -6,7 +6,7 @@ Tags: #system-design
 
 
 
-![[Pasted image 20260707155618.png]]
+![Pasted image 20260707155618.png](https://lh3.googleusercontent.com/d/1tlboviYWfe_uon60RCgE8JtfqBYmC3oc)
 
 ### Khi hệ thống "sập" vì Hot Partition trên DynamoDB
 
@@ -39,7 +39,7 @@ Cả 4 giải pháp trên đều thường xuyên xuất hiện trong các buổ
 
 ### A  Kỹ thuật Write Sharding (Giải pháp tối ưu)
 
-![[Pasted image 20260707160136.png]]
+![Pasted image 20260707160136.png](https://lh3.googleusercontent.com/d/1Ro3xj6A8q06tRAQnp0iiTYouUqt21ydu)
 
 DynamoDB sử dụng hàm băm (hash function) trên **Partition Key (PK)** để xác định **Physical Shard** (phân đoạn vật lý) nào sẽ tiếp nhận lệnh ghi. Quy tắc mặc định là: 1 giá trị PK = 1 Shard = 1 giới hạn throughput (thường là 1K - 3K WPS tùy cấu hình). Khi một Tenant (khách hàng) đẩy lượng ghi lên tới 9K WPS, Shard đó sẽ bị quá tải (cap out).
 

@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### 4 chiến lược Database Sharding. 4 kết quả Scaling hoàn toàn khác biệt. Chỉ cần một nước đi sai lầm, bạn sẽ làm "hot shard" Primary Database ngay đúng dịp Black Friday.
 
-![[Pasted image 20260623143540.png]]
+![Pasted image 20260623143540.png](https://lh3.googleusercontent.com/d/1PjB2cd39oBqUbBgNds6E31gsHDybHRm0)
 
 Bảng `orders` trong Postgres của bạn vừa cán mốc 500 triệu bản ghi.
 

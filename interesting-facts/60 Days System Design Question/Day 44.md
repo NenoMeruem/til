@@ -5,7 +5,7 @@ Tags: #system-design
 ### Your team just shipped “offline mode” for your field-service app.
 
 
-![[Pasted image 20261028135736.png]]
+![Pasted image 20261028135736.png](https://lh3.googleusercontent.com/d/1MPY6ISs8ViwRcfD7esviue5YgkRjfnvf)
 
 
 Đội ngũ của bạn vừa phát hành tính năng “chế độ ngoại tuyến” (offline mode) cho ứng dụng hiện trường (field-service app).
@@ -45,7 +45,7 @@ Hãy chọn một — **A, B, C, hoặc D** — và giải thích tại sao. (Ph
 
 **Tại sao D là người chiến thắng (Engine CRDT — Automerge / Yjs):**
 
-![[Pasted image 20261028140002.png]]
+![Pasted image 20261028140002.png](https://lh3.googleusercontent.com/d/11V-5ZUZLqkSr2L-EZqqmE0qwZBS9xvuG)
 
 CRDT (Conflict-free Replicated Data Types - Kiểu dữ liệu nhân bản không xung đột) là cách tiếp cận duy nhất đảm bảo về mặt toán học rằng quá trình merge dữ liệu sẽ *luôn* cho ra cùng một kết quả, bất kể thứ tự các operation (thao tác) đến server như thế nào. Chúng có tính giao hoán (commutative), kết hợp (associative) và đẳng lũy (idempotent).
 

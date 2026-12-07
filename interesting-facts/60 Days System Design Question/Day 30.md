@@ -3,7 +3,7 @@ Tags: #system-design
 
 ### You’re building a file upload service. 10TB of user files today. 100TB in 12 months.
 
-![[Pasted image 20260819172453.png]]
+![Pasted image 20260819172453.png](https://lh3.googleusercontent.com/d/1KktPRRGEBVHQIUp-dp8-2ZwEiyHj7DKf)
 
 
 
@@ -43,7 +43,7 @@ Nếu team của bạn cũng từng cãi nhau ló đom đóm vì bài toán này
 
 **Tại sao A lại thắng (S3):**
 
-![[Pasted image 20260819172529.png]]
+![Pasted image 20260819172529.png](https://lh3.googleusercontent.com/d/1uyDsoR4H-VIB876XkoXN8E6gnbk5lmc3)
 
 Một Storage Layer duy nhất. Không cần Capacity Planning. Mọi Service đều đọc dữ liệu từ cùng một Bucket thông qua S3 Key được lưu trực tiếp trong Database của bạn.
 

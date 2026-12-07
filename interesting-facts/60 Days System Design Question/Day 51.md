@@ -5,7 +5,7 @@ Tags: #system-design
 
 ### You’re building a B2B SaaS product
 
-![[Pasted image 20261201163752.png]]
+![Pasted image 20261201163752.png](https://lh3.googleusercontent.com/d/1gRNBCUIcGbs8gcE-qAiUn-gX1lQolsob)
 
 
 

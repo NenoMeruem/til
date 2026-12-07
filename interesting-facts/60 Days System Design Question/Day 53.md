@@ -5,7 +5,7 @@ Tags: #system-design
 ### Your migration ran fine in staging.
 
 
-![[Pasted image 20261202160810.png]]
+![Pasted image 20261202160810.png](https://lh3.googleusercontent.com/d/1knqrAw05_GXQsAso1sGfJuQoMJsRIwFw)
 
 
 
@@ -35,7 +35,7 @@ Hãy chọn một đáp án — **A, B, C, hoặc D** — và giải thích lý 
 
  **Tại sao Phương án B là chính xác?**
 
-![[Pasted image 20261202161420.png]]
+![Pasted image 20261202161420.png](https://lh3.googleusercontent.com/d/1xwR_aSadv1c6VOVHKJUBeS-2iJNkX_Vv)
 
 Quy trình gồm 2 pha (Two phases):
 *   **Pha 1 — Mở rộng (Expand):** Thêm hai cột `first_name` và `last_name` ở trạng thái cho phép `NULL` (nullable). Trên PostgreSQL, việc thêm một cột `nullable` và không có giá trị mặc định (`no default`) chỉ là một thao tác cập nhật metadata (siêu dữ liệu) — diễn ra gần như tức thì và **không hề gây lock** (khóa bảng). 

@@ -4,7 +4,7 @@ Tags: #system-design
 
 ### Your production LLM agent just returned this JSON to your order processing service
 
-![[Pasted image 20261130144422.png]]
+![Pasted image 20261130144422.png](https://lh3.googleusercontent.com/d/1NLoTb3ygGBZFqQdrLn_IlXN_rAYjN1Lk)
 
 
 
@@ -37,7 +37,7 @@ Nếu team của bạn đang đưa các agent lên production, hãy chia sẻ b�
 
 **Lý do B là phương án tối ưu (Structured outputs / API-level schema enforcement - Ép buộc schema ở tầng API):**
 
-![[Pasted image 20261130145149.png]]
+![Pasted image 20261130145149.png](https://lh3.googleusercontent.com/d/1x5iNTFXspGoXHEEkJC1d7Q-m2pYEI-Mf)
 
 Đây là lựa chọn duy nhất triệt tiêu được gốc rễ vấn đề. Khi bạn dùng `response_format: { type: “json_schema” }` của OpenAI, tính năng tool use / converse API của Bedrock, hay `response_schema` của Gemini, quá trình *token sampling* (lấy mẫu token) của model sẽ bị *giới hạn (constraint)* — nó không thể sinh ra output vi phạm schema. Không có chuyện “ít có khả năng sai hơn đâu”. Mà là **tuyệt đối không thể**.
 
