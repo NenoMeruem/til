@@ -1,4 +1,6 @@
 
+Node: [[article]]
+Tags: #ai
 
 ![Pasted image 20261103135033.png](https://lh3.googleusercontent.com/d/1jGh1v-dy1m_6zllj9wYeJFEA7yYvFQLR)
 
